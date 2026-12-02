@@ -9,7 +9,7 @@ from pathlib import Path
 USER = os.environ.get("GH_USER", "LuizF07")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 OUT = Path(os.environ.get("OUT_DIR", "dist"))
-ACC, TXT, DIM, BLUE, BORDER, BG = "#00e5a0", "#e6edf3", "#8b949e", "#58a6ff", "#21262d", "#0b0f14"
+ACC, TXT, DIM, BLUE, BORDER, BG = "#38bdf8", "#e6edf3", "#8b949e", "#a5b4fc", "#21262d", "#0b0f14"
 MONO = "ui-monospace,SFMono-Regular,'JetBrains Mono',Consolas,'Liberation Mono',Menlo,monospace"
 SANS = "'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif"
 LANG_COLORS = {

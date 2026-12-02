@@ -4,7 +4,7 @@ Edite a lista BLOCKS e rode:  python3 scripts/terminal.py
 from html import escape
 from pathlib import Path
 
-ACC, TXT, DIM, BLUE = "#00e5a0", "#e6edf3", "#8b949e", "#58a6ff"
+ACC, TXT, DIM, BLUE = "#38bdf8", "#e6edf3", "#8b949e", "#a5b4fc"
 FONT = "ui-monospace,SFMono-Regular,'JetBrains Mono','Fira Code',Consolas,'Liberation Mono',Menlo,monospace"
 W, FS, CW, LH, PADX, TOP = 880, 14, 8.4, 22, 28, 66
 TYPE, HOLD = 0.055, 5.0
